@@ -1,13 +1,604 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=home/Home.html">
-  <title>MADHAN360 | Madhan Kumar</title>
-  <link rel="canonical" href="home/Home.html">
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MADHAN360 — Madhan Kumar | Enterprise Technology &amp; Transformation Leader</title>
+  <meta name="description" content="Madhan Kumar (MADHAN360) — Enterprise Technology &amp; Transformation Leader with 26+ years in ERP, Supply Chain, Aviation MRO, Salesforce CRM, Programme Delivery, and Data Analytics.">
+  <meta property="og:title" content="MADHAN360 — Enterprise Technology &amp; Transformation Leader">
+  <meta property="og:description" content="26+ years connecting technology, people, and business transformation across India, GCC, New Zealand, and global markets.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://madhan360.com">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-deep': '#0F1F3D',
+        'charcoal-ink': '#1E2430',
+        'gold-accent': '#B8934B',
+        'blue-highlight': '#2D5F9F',
+        'light-primary': '#00071B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F1F3D',
+        'light-on-primary-container': '#7887AB',
+        'light-secondary': '#785916',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFD485',
+        'light-on-secondary-container': '#795A17',
+        'light-tertiary': '#000819',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#002043',
+        'light-on-tertiary-container': '#5B89CC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9F9FF',
+        'light-on-background': '#161C27',
+        'light-surface': '#F9F9FF',
+        'light-surface-dim': '#D4DAEA',
+        'light-surface-bright': '#F9F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F3FF',
+        'light-surface-container': '#E8EEFE',
+        'light-surface-container-high': '#E3E8F9',
+        'light-surface-container-highest': '#DDE2F3',
+        'light-on-surface': '#161C27',
+        'light-surface-variant': '#E1E2EB',
+        'light-on-surface-variant': '#45474E',
+        'light-outline': '#75777E',
+        'light-outline-variant': '#C5C6CE',
+        'light-inverse-surface': '#2A303D',
+        'light-inverse-on-surface': '#ECF0FF',
+        'light-inverse-primary': '#B7C6ED',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#B7C6ED',
+        'dark-on-primary': '#21304F',
+        'dark-primary-container': '#0F1F3D',
+        'dark-on-primary-container': '#7887AB',
+        'dark-secondary': '#EAC174',
+        'dark-on-secondary': '#412D00',
+        'dark-secondary-container': '#604400',
+        'dark-on-secondary-container': '#DBB367',
+        'dark-tertiary': '#A7C8FF',
+        'dark-on-tertiary': '#003060',
+        'dark-tertiary-container': '#002043',
+        'dark-on-tertiary-container': '#5B89CC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0D131F',
+        'dark-on-background': '#DDE2F3',
+        'dark-surface': '#0D131F',
+        'dark-surface-dim': '#0D131F',
+        'dark-surface-bright': '#333946',
+        'dark-surface-container-lowest': '#080E19',
+        'dark-surface-container-low': '#161C27',
+        'dark-surface-container': '#1A202B',
+        'dark-surface-container-high': '#242A36',
+        'dark-surface-container-highest': '#2F3541',
+        'dark-on-surface': '#DDE2F3',
+        'dark-surface-variant': '#45474E',
+        'dark-on-surface-variant': '#C5C6CE',
+        'dark-outline': '#8F9098',
+        'dark-outline-variant': '#45474E',
+        'dark-inverse-surface': '#DDE2F3',
+        'dark-inverse-on-surface': '#2A303D',
+        'dark-inverse-primary': '#505E80',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '48px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Schibsted Grotesk"', 'sans-serif'],
+        'headline': ['"Schibsted Grotesk"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&amp;family=Schibsted+Grotesk:wght@600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
 </head>
-<body>
-  <p>Redirecting to <a href="home/Home.html">MADHAN360 Executive Portfolio</a>…</p>
-</body>
-</html>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Shared Executive Navigation Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+        <a href="../home/Home.html" class="flex items-center gap-2.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-highlight rounded-sm">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="4" fill="#0F1F3D"></rect>
+            <path d="M6 20V8H9.2L14 15.2L18.8 8H22V20H19.2V12.5L14.8 19H13.2L8.8 12.5V20H6Z" fill="#FFFFFF"></path>
+            <circle cx="22.5" cy="6.5" r="2" fill="#B8934B"></circle>
+          </svg>
+          <span class="font-headline text-title-lg text-navy-deep tracking-tight">MADHAN360</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="../home/Home.html" aria-current="page" class="font-label text-label-lg text-navy-deep border-b-2 border-gold-accent py-1">Home</a>
+          <a href="../about/AboutMe.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy-deep py-1 transition-colors duration-state-change">About Me</a>
+          <a href="../experience/Experience.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy-deep py-1 transition-colors duration-state-change">Experience</a>
+          <a href="../expertise/Expertise.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy-deep py-1 transition-colors duration-state-change">Expertise</a>
+          <a href="../portfolio/ProjectPortfolio.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy-deep py-1 transition-colors duration-state-change">Project Portfolio</a>
+          <a href="../insights/Insights.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy-deep py-1 transition-colors duration-state-change">Insights</a>
+          <a href="../contact/Contact.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy-deep py-1 transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="../contact/Contact.html#cv-request" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-navy-deep text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-tertiary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-highlight">
+            <span class="material-symbols-outlined text-title-md text-gold-accent" aria-hidden="true">description</span>
+            <span data-design-text-token="label-lg">Executive CV</span>
+          </a>
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-navy-deep">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
+          <a href="../home/Home.html" aria-current="page" class="font-label text-label-lg text-navy-deep py-2 px-3 rounded bg-light-surface-container-low">Home</a>
+          <a href="../about/AboutMe.html" class="font-label text-label-lg text-light-on-surface-variant py-2 px-3 rounded hover:bg-light-surface-container-low">About Me</a>
+          <a href="../experience/Experience.html" class="font-label text-label-lg text-light-on-surface-variant py-2 px-3 rounded hover:bg-light-surface-container-low">Experience</a>
+          <a href="../expertise/Expertise.html" class="font-label text-label-lg text-light-on-surface-variant py-2 px-3 rounded hover:bg-light-surface-container-low">Expertise</a>
+          <a href="../portfolio/ProjectPortfolio.html" class="font-label text-label-lg text-light-on-surface-variant py-2 px-3 rounded hover:bg-light-surface-container-low">Project Portfolio</a>
+          <a href="../insights/Insights.html" class="font-label text-label-lg text-light-on-surface-variant py-2 px-3 rounded hover:bg-light-surface-container-low">Insights</a>
+          <a href="../contact/Contact.html" class="font-label text-label-lg text-light-on-surface-variant py-2 px-3 rounded hover:bg-light-surface-container-low">Contact</a>
+          <a href="../contact/Contact.html#cv-request" class="mt-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2.5 rounded bg-navy-deep text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-title-md text-gold-accent" aria-hidden="true">description</span>
+            <span>Executive CV</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Executive Hero Section -->
+      <section class="bg-navy-deep text-light-on-primary">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg py-section-md md:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-hero" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-light-tertiary-container border border-gold-accent/40 text-light-on-primary font-label text-label-md">
+                <span class="inline-block w-2 h-2 rounded-full bg-gold-accent" aria-hidden="true"></span>
+                <span data-design-text-token="label-md">26+ Years Enterprise Leadership</span>
+              </span>
+              <span class="font-mono text-mono-md text-dark-on-surface-variant">Coimbatore, India · Global</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <p class="font-label text-label-lg text-gold-accent tracking-wide uppercase">Madhan Kumar</p>
+              <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+                Enterprise Technology &amp; Transformation Leader
+              </h1>
+              <p class="font-body text-body-lg text-light-inverse-on-surface max-w-prose text-pretty">
+                ERP | Supply Chain | Aviation MRO | Enterprise Applications | Data Analytics | AI &amp; Digital Transformation
+              </p>
+              <p class="font-body text-body-md text-dark-on-surface-variant italic">
+                “Connecting Technology, People and Business Transformation.”
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="../contact/Contact.html" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-gold-accent text-navy-deep font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+                <span data-design-text-token="label-lg">Initiate Executive Conversation</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+              <!-- COMPONENT: button-secondary -->
+              <a href="../portfolio/ProjectPortfolio.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-light-on-primary-container/40 bg-transparent text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-tertiary-container">
+                <span data-design-text-token="label-lg">Explore Case Studies</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="w-full max-w-[360px] rounded-md overflow-hidden border border-gold-accent/40 bg-light-tertiary-container">
+              <img src="../images/madhan_executive_portrait.jpg" alt="Madhan Kumar — Enterprise Technology and Transformation Leader" class="w-full aspect-[2/3] object-cover object-top block">
+              <div class="px-gutter-md py-3 bg-light-tertiary-container border-t border-gold-accent/30 flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-primary">Coimbatore, India · Global</span>
+                <span class="font-mono text-mono-md text-gold-accent">MADHAN360</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Executive Highlights Bar -->
+      <section class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl grid grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <div class="flex flex-col gap-1">
+            <span class="font-display text-display-md-mobile md:text-display-md text-navy-deep tabular-nums">26+</span>
+            <span class="font-label text-label-md text-light-on-surface-variant">Years Progressive Experience</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-headline text-headline-sm md:text-headline-md text-navy-deep">ERP · SCM · MRO</span>
+            <span class="font-label text-label-md text-light-on-surface-variant">Enterprise Platforms &amp; CRM</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-headline text-headline-sm md:text-headline-md text-navy-deep">PMO Governance</span>
+            <span class="font-label text-label-md text-light-on-surface-variant">End-to-End Programme Delivery</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="font-headline text-headline-sm md:text-headline-md text-navy-deep">Power BI &amp; AI</span>
+            <span class="font-label text-label-md text-light-on-surface-variant">KPI, SLA &amp; ESG Analytics</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Executive Positioning & Career History -->
+      <section class="py-section-md md:py-section-lg bg-light-surface">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Executive Profile</span>
+            <h2 class="font-headline text-headline-lg text-navy-deep text-balance">
+              From Hands-On Engineering to Global Enterprise Transformation
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+              Positioned for Director of IT, Head of Enterprise Applications, Senior Programme Director, and Enterprise Transformation Leadership roles.
+            </p>
+            <a href="../about/AboutMe.html" class="inline-flex items-center gap-2 font-label text-label-lg text-blue-highlight hover:underline w-fit">
+              <span>Read Full Executive Profile</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <p class="font-body text-body-lg text-light-on-surface text-pretty">
+              Madhan Kumar brings a rare combination of deep technical architecture, business-process consulting, operational governance, and global programme delivery across manufacturing, supply chain, aviation MRO, and enterprise Salesforce CRM.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-1">
+                <span class="font-mono text-mono-md text-blue-highlight">Aug 2026 – Present</span>
+                <span class="font-headline text-title-md text-navy-deep">Dotts Tech LLC</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Senior Program Manager — Enterprise Salesforce Real Estate CRM programme delivery, governance, and UAT handover.</span>
+              </div>
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-1">
+                <span class="font-mono text-mono-md text-blue-highlight">Apr 2015 – Aug 2026</span>
+                <span class="font-headline text-title-md text-navy-deep">Ultramain Software India</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Designation: Manager – Customer Support. Project Responsibility: Overall Project Manager – Cathay Pacific Airbus A350 ITM Programme, Phase 1; also supported Unity convergence and QA governance.</span>
+              </div>
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-1">
+                <span class="font-mono text-mono-md text-blue-highlight">Jan 2008 – Apr 2015</span>
+                <span class="font-headline text-title-md text-navy-deep">Hyundai–Seyon Hanil E-Wha</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Deputy Manager – Software Projects leading multi-location HEROS ERP, SCM, WMS, MES, and SAP FICO integration.</span>
+              </div>
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-1">
+                <span class="font-mono text-mono-md text-blue-highlight">Mar 2005 – Dec 2007</span>
+                <span class="font-headline text-title-md text-navy-deep">Leiten Technologies</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Senior Business Analyst &amp; Solution Architect for enterprise application delivery and process consulting.</span>
+              </div>
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-1">
+                <span class="font-mono text-mono-md text-blue-highlight">Aug 2000 – Apr 2005</span>
+                <span class="font-headline text-title-md text-navy-deep">Glinsys</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Lead Software Architect designing database-driven business applications and legacy modernisation.</span>
+              </div>
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col gap-1">
+                <span class="font-mono text-mono-md text-blue-highlight">Oct 1998 – Jul 2000 · Jul 1996 – Sep 1998</span>
+                <span class="font-headline text-title-md text-navy-deep">Independent &amp; Bharath Computer</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Freelance Software Developer (1998–2000) following early career as Computer Training Faculty at Bharath Computer (1996–1998).</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Expertise Preview -->
+      <section class="py-section-md md:py-section-lg bg-light-surface-container-low border-y border-light-outline-variant">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Core Capabilities</span>
+              <h2 class="font-headline text-headline-lg text-navy-deep">Six Pillars of Enterprise Leadership</h2>
+            </div>
+            <a href="../expertise/Expertise.html" class="inline-flex items-center gap-2 font-label text-label-lg text-blue-highlight hover:underline">
+              <span>View All Capabilities</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy-deep">Enterprise Technology</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">ERP &amp; Process Reengineering</p>
+                </div>
+                <span class="material-symbols-outlined text-title-lg text-blue-highlight" aria-hidden="true">domain</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                Enterprise ERP, enterprise applications, business process reengineering, and digital transformation.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy-deep">Supply Chain &amp; Manufacturing</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">SCM, WMS, MES &amp; Automation</p>
+                </div>
+                <span class="material-symbols-outlined text-title-lg text-blue-highlight" aria-hidden="true">precision_manufacturing</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                WMS, inventory control, procurement, MES, PLC/SCADA integration, and SAP FICO &amp; HRMS interfaces.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy-deep">Aviation Technology</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">MRO ERP &amp; Global Delivery</p>
+                </div>
+                <span class="material-symbols-outlined text-title-lg text-blue-highlight" aria-hidden="true">flight_takeoff</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                Aviation MRO ERP, ULTRAMAIN Unity, global airline customer delivery, upgrades, and release governance.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy-deep">Programme &amp; Delivery</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">PMO &amp; Stakeholder Governance</p>
+                </div>
+                <span class="material-symbols-outlined text-title-lg text-blue-highlight" aria-hidden="true">account_tree</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                Programme management, PMO governance, resource management, risk control, and customer success.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy-deep">Data &amp; Analytics</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Power BI, KPI &amp; ESG Reporting</p>
+                </div>
+                <span class="material-symbols-outlined text-title-lg text-blue-highlight" aria-hidden="true">monitoring</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                Power BI executive dashboards, Power Query, SLA trend analysis, MIS, and ESG reporting support.
+              </p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy-deep">Digital &amp; AI Transformation</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary">Emerging Specialisation</p>
+                </div>
+                <span class="material-symbols-outlined text-title-lg text-blue-highlight" aria-hidden="true">neurology</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                Enterprise AI adoption, intelligent workflow automation, AI-assisted business analysis, and reporting.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Enterprise Case Studies -->
+      <section class="py-section-md md:py-section-lg bg-light-surface">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-light-secondary uppercase tracking-wider">Selected Programmes</span>
+              <h2 class="font-headline text-headline-lg text-navy-deep">Featured Enterprise Case Studies</h2>
+            </div>
+            <a href="../portfolio/ProjectPortfolio.html" class="inline-flex items-center gap-2 font-label text-label-lg text-blue-highlight hover:underline">
+              <span>View All 4 Case Studies</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-md text-light-secondary">Cathay Pacific Airways · Ultramain Systems (2015–2016)</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy-deep">Cathay Pacific – Airbus A350 ITM Programme – Phase 1</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  Overall Project Manager leading a 5–10 member team for the Airbus A350 ITM – Phase 1 programme, integrating ULTRAMAIN with Airbus Flight Hour Services (FHS). Successfully implemented.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <a href="../portfolio/ProjectPortfolio.html#cathay-a350" class="font-label text-label-md text-blue-highlight hover:underline">Read Case Study</a>
+                <span class="material-symbols-outlined text-title-md text-blue-highlight" aria-hidden="true">arrow_forward</span>
+              </footer>
+            </article>
+
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-md text-light-secondary">Hyundai–Seyon Hanil E-Wha</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy-deep">HEROS – Enterprise ERP Transformation</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  Multi-location ERP, SCM, WMS, and MES programme connecting procurement, barcode/PDA inventory, PLC/SCADA, and SAP FICO across manufacturing operations.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <a href="../portfolio/ProjectPortfolio.html#heros" class="font-label text-label-md text-blue-highlight hover:underline">Read Case Study</a>
+                <span class="material-symbols-outlined text-title-md text-blue-highlight" aria-hidden="true">arrow_forward</span>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-md text-light-secondary">Ultramain Software India</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy-deep">Global Product Version Convergence</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  Contributed to and coordinated ULTRAMAIN Unity product-version convergence initiatives, supporting release governance, QA readiness, and product standardisation.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <a href="../portfolio/ProjectPortfolio.html#convergence" class="font-label text-label-md text-blue-highlight hover:underline">Read Case Study</a>
+                <span class="material-symbols-outlined text-title-md text-blue-highlight" aria-hidden="true">arrow_forward</span>
+              </footer>
+            </article>
+
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-md">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-md text-light-secondary">Dotts Tech LLC</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-navy-deep">TARRAD – Salesforce Real Estate CRM</h3>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  Enterprise CRM delivery covering Sales, Booking, SPA Documents, Finance, Resale, NOC, DocuSign integration, UAT, and production handover.
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+                <a href="../portfolio/ProjectPortfolio.html#tarrad" class="font-label text-label-md text-blue-highlight hover:underline">Read Case Study</a>
+                <span class="material-symbols-outlined text-title-md text-blue-highlight" aria-hidden="true">arrow_forward</span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Career Highlights & Executive CTA -->
+      <section class="py-section-md bg-navy-deep text-light-on-primary">
+        <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg flex flex-col lg:flex-row items-start lg:items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-md text-gold-accent uppercase tracking-wider">Global Executive Availability</span>
+            <h2 class="font-headline text-headline-lg text-light-on-primary text-balance">
+              Ready to Lead Enterprise Technology &amp; Transformation Programmes
+            </h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant">
+              Open to senior leadership roles across India, GCC, New Zealand, and international enterprise organisations.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="../contact/Contact.html" data-component-id="button-accent" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-gold-accent text-navy-deep font-label text-label-lg hover:bg-light-secondary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Contact Madhan Kumar</span>
+            </a>
+            <a href="../experience/Experience.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-light-on-primary-container/40 text-light-on-primary font-label text-label-lg hover:bg-light-tertiary-container transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">View Career Timeline</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Executive Footer -->
+    <footer class="bg-charcoal-ink text-light-inverse-on-surface border-t border-light-outline-variant/20">
+      <div class="max-w-[1200px] mx-auto px-gutter-md md:px-gutter-lg py-section-md grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span class="font-headline text-title-lg text-light-on-primary">MADHAN360</span>
+          <p class="font-body text-body-sm text-dark-on-surface-variant max-w-sm">
+            Connecting Technology, People and Business Transformation.
+          </p>
+          <p class="font-mono text-mono-md text-gold-accent pt-gutter-xs">
+            Coimbatore, India · Global
+          </p>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-primary uppercase tracking-wider mb-1">Navigation</span>
+          <div class="grid grid-cols-2 gap-gutter-xs font-body text-body-sm text-dark-on-surface-variant">
+            <a href="../home/Home.html" class="hover:text-light-on-primary">Home</a>
+            <a href="../about/AboutMe.html" class="hover:text-light-on-primary">About Me</a>
+            <a href="../experience/Experience.html" class="hover:text-light-on-primary">Experience</a>
+            <a href="../expertise/Expertise.html" class="hover:text-light-on-primary">Expertise</a>
+            <a href="../portfolio/ProjectPortfolio.html" class="hover:text-light-on-primary">Project Portfolio</a>
+            <a href="../insights/Insights.html" class="hover:text-light-on-primary">Insights</a>
+            <a href="../contact/Contact.html" class="hover:text-light-on-primary">Contact</a>
+          </div>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-light-on-primary uppercase tracking-wider mb-1">Connect</span>
+          <a href="../contact/Contact.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Executive Enquiry Form</a>
+          <a href="https://www.linkedin.com/in/madhan-s-077933b2" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 font-body text-body-sm text-dark-on-surface-variant hover:text-light-on-primary w-fit">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path></svg>
+            <span>LinkedIn</span>
+          </a>
+          <span class="font-mono text-mono-md text-dark-on-surface-variant pt-gutter-sm">madhan360.com</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const toggleBtn = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (toggleBtn && mobileMenu) {
+      toggleBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden', !isHidden);
+        toggleBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+    }
+  </script>
+
+
+</body></html>
