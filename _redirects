@@ -1,0 +1,12 @@
+/about /about/ 301
+/about/ /about/AboutMe.html 200
+/experience /experience/ 301
+/experience/ /experience/Experience.html 200
+/expertise /expertise/ 301
+/expertise/ /expertise/Expertise.html 200
+/portfolio /portfolio/ 301
+/portfolio/ /portfolio/ProjectPortfolio.html 200
+/insights /insights/ 301
+/insights/ /insights/Insights.html 200
+/contact /contact/ 301
+/contact/ /contact/Contact.html 200
