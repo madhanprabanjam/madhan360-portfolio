@@ -1,0 +1,25 @@
+MADHAN360 static deployment package
+
+Structure:
+- index.html redirects to home/Home.html
+- home/Home.html
+- about/AboutMe.html
+- experience/Experience.html
+- expertise/Expertise.html
+- portfolio/ProjectPortfolio.html
+- insights/Insights.html
+- contact/Contact.html
+- assets/portrait.png
+
+Navigation paths have been aligned with the exported folder structure.
+The portrait image is stored locally in assets/portrait.png.
+The unverified Synergy Project Management certificate card was removed.
+
+Contact form:
+The form uses a mailto workflow addressed to madanking@gmail.com.
+It opens the visitor's configured email application with the enquiry prefilled.
+It does NOT store submissions on a server or guarantee delivery.
+For server-side form handling, connect a form provider or backend before relying on submissions.
+
+CV:
+No CV PDF was present in the supplied export. Existing CV links route to the Contact page's CV request section; add a verified PDF before advertising direct downloads.
